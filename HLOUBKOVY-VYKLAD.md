@@ -83,7 +83,6 @@ Reprezentativní místní formulace:
 
 **Místní opora.** [rejstřík komentáře](INDEX.md); [úvod komentáře](00-uvod.md); [místní výkladové otázky](VYKLADOVE-OTAZKY.md); [místní zásady](ZASADY.md); [§ 1](01-dokumentace-ulozeni-preprava.md); [§ 4](01-dokumentace-ulozeni-preprava.md); [§ 13](01-dokumentace-ulozeni-preprava.md); [§ 20 — Zabezpečení ohroženého prostoru](02-oznacovani-strelnice-provozni-rad.md); [Příloha č. 2](03-prilohy-1-2.md)
 
-
 ## 3. Působnost, adresáti, výluky a výjimky
 
 **Zjištění z místního komentáře.**
